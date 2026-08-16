@@ -47,6 +47,7 @@ Foundational patterns and approaches for structuring software systems.
 Tools and methods for planning, visualizing, and communicating software architecture.
 
 - [C4 Model](https://c4model.com/) — Lightweight approach for visualizing software architecture at multiple levels of abstraction.
+- [Canopy](https://canopy.8starlabs.com/) - GitHub-connected architecture maps for visualizing services, dependencies, ownership, and cost context.
 - [Structurizr](https://structurizr.com/) — Tooling for creating C4 architecture diagrams as code.
 - [PlantUML](https://plantuml.com/) — Text-based diagramming tool for architecture and design models.
 - [Mermaid](https://mermaid.js.org/) — Markdown-friendly diagramming and flowchart tool.
